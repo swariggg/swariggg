@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="EcoRAEE Cloud"><style>.fl{animation:f 9s ease-in-out infinite}@keyframes f{50%{transform:translateY(-16px)}}.tw{animation:t 3.2s ease-in-out infinite}@keyframes t{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.fl,.tw{animation:none}}</style>
+<defs><clipPath id="o"><rect width="480" height="260" rx="18"/></clipPath>
+<filter id="frost" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="feather" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="7.0"/></filter>
+<filter id="soft" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g clip-path="url(#o)"><g id="back"><rect x="-480" y="-260" width="1440" height="780" fill="#14121F"/><circle cx="52" cy="40" r="56" fill="#9F85F5"/><circle cx="440" cy="150" r="46" fill="#7594F0"/><circle cx="330" cy="8" r="26" fill="#EC7AB7"/></g>
+<clipPath id="p"><rect x="14" y="14" width="452" height="232" rx="28"/></clipPath>
+<mask id="rim"><rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-width="30" filter="url(#feather)"/></mask>
+<g clip-path="url(#p)"><g filter="url(#frost)"><use href="#back"/></g>
+<g mask="url(#rim)"><g filter="url(#soft)"><use href="#back" transform="translate(240.0 130.0) scale(1.0487 1.0948) translate(-240.0 -130.0)"/></g></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="#fff" fill-opacity=".09"/></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-opacity=".26"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+<path stroke-opacity=".75" d="M15.5 42A26.5 26.5 0 0 1 42 15.5H194.8"/>
+<path stroke-opacity=".45" d="M464.5 218A26.5 26.5 0 0 1 438 244.5H321.36"/></g><g transform="translate(67 14) scale(.72)"><g fill="none" stroke="#E9DDFF" stroke-width="2"><circle cx="240" cy="80" r="46"/><ellipse cx="240" cy="80" rx="130" ry="30" stroke-opacity=".5" transform="rotate(-10 240 80)"/></g><path d="M219 99C219 67 242 58 265 58C265 86 249 104 219 99ZM219 99L251 72" fill="#A7F3D0" fill-opacity=".65" stroke="#ECFDF5"/><circle cx="115" cy="104" r="8" fill="#F9A8D4"/><circle cx="365" cy="54" r="10" fill="#B4C6FF"/></g>
+<text x="36" y="158" font-size="18" font-weight="700" fill="#fff">✦ EcoRAEE Cloud</text><text x="36" y="183" font-size="13.5" fill="#E4E0F2">Tracks electrical and electronic waste</text><text x="36" y="202" font-size="13.5" fill="#E4E0F2">generated at a university.</text>
+<text x="36" y="228" font-size="12.5" font-weight="600" fill="#FFD3EA">Python · FastAPI · JavaScript · SQL Server</text></g></svg>

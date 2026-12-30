@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Microservices"><style>.fl{animation:f 9s ease-in-out infinite}@keyframes f{50%{transform:translateY(-16px)}}.tw{animation:t 3.2s ease-in-out infinite}@keyframes t{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.fl,.tw{animation:none}}</style>
+<defs><clipPath id="o"><rect width="480" height="260" rx="18"/></clipPath>
+<filter id="frost" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="feather" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="7.0"/></filter>
+<filter id="soft" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g clip-path="url(#o)"><g id="back"><rect x="-480" y="-260" width="1440" height="780" fill="#14121F"/><circle cx="48" cy="222" r="54" fill="#7594F0"/><circle cx="436" cy="60" r="52" fill="#9F85F5"/><circle cx="172" cy="6" r="28" fill="#EC7AB7"/></g>
+<clipPath id="p"><rect x="14" y="14" width="452" height="232" rx="28"/></clipPath>
+<mask id="rim"><rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-width="30" filter="url(#feather)"/></mask>
+<g clip-path="url(#p)"><g filter="url(#frost)"><use href="#back"/></g>
+<g mask="url(#rim)"><g filter="url(#soft)"><use href="#back" transform="translate(240.0 130.0) scale(1.0487 1.0948) translate(-240.0 -130.0)"/></g></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="#fff" fill-opacity=".09"/></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-opacity=".26"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+<path stroke-opacity=".75" d="M15.5 42A26.5 26.5 0 0 1 42 15.5H194.8"/>
+<path stroke-opacity=".45" d="M464.5 218A26.5 26.5 0 0 1 438 244.5H321.36"/></g><g transform="translate(67 14) scale(.72)"><path d="M120 87C165 87 160 47 205 47M120 87C165 87 170 107 215 107M265 47C320 47 320 75 355 75M275 107C320 107 320 75 355 75" fill="none" stroke="#F4EEFF" stroke-opacity=".65" stroke-width="2"/><rect x="60" y="69" width="62" height="36" rx="10" fill="#F9A8D4" fill-opacity=".45" stroke="#F9A8D4"/><rect x="205" y="29" width="62" height="36" rx="10" fill="#B4C6FF" fill-opacity=".45" stroke="#B4C6FF"/><rect x="215" y="89" width="62" height="36" rx="10" fill="#C4B5FD" fill-opacity=".45" stroke="#C4B5FD"/><rect x="355" y="57" width="62" height="36" rx="10" fill="#A7F3D0" fill-opacity=".45" stroke="#A7F3D0"/></g>
+<text x="36" y="158" font-size="18" font-weight="700" fill="#fff">✦ Microservices</text><text x="36" y="183" font-size="13.5" fill="#E4E0F2">Four independent APIs, four languages,</text><text x="36" y="202" font-size="13.5" fill="#E4E0F2">each with its own database.</text>
+<text x="36" y="228" font-size="12.5" font-weight="600" fill="#FFD3EA">Python · Java · Go · Node · Docker</text></g></svg>

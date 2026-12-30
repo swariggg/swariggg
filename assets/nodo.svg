@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Nodo · Admissions"><style>.fl{animation:f 9s ease-in-out infinite}@keyframes f{50%{transform:translateY(-16px)}}.tw{animation:t 3.2s ease-in-out infinite}@keyframes t{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.fl,.tw{animation:none}}</style>
+<defs><clipPath id="o"><rect width="480" height="260" rx="18"/></clipPath>
+<filter id="frost" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="feather" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="7.0"/></filter>
+<filter id="soft" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="260"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g clip-path="url(#o)"><g id="back"><rect x="-480" y="-260" width="1440" height="780" fill="#14121F"/><circle cx="428" cy="42" r="58" fill="#EC7AB7"/><circle cx="40" cy="126" r="40" fill="#9F85F5"/><circle cx="400" cy="244" r="30" fill="#7594F0"/></g>
+<clipPath id="p"><rect x="14" y="14" width="452" height="232" rx="28"/></clipPath>
+<mask id="rim"><rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-width="30" filter="url(#feather)"/></mask>
+<g clip-path="url(#p)"><g filter="url(#frost)"><use href="#back"/></g>
+<g mask="url(#rim)"><g filter="url(#soft)"><use href="#back" transform="translate(240.0 130.0) scale(1.0487 1.0948) translate(-240.0 -130.0)"/></g></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="#fff" fill-opacity=".09"/></g>
+<rect x="14" y="14" width="452" height="232" rx="28" fill="none" stroke="#fff" stroke-opacity=".26"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+<path stroke-opacity=".75" d="M15.5 42A26.5 26.5 0 0 1 42 15.5H194.8"/>
+<path stroke-opacity=".45" d="M464.5 218A26.5 26.5 0 0 1 438 244.5H321.36"/></g><g transform="translate(67 14) scale(.72)"><rect x="70" y="28" width="340" height="120" rx="14" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".3"/><circle cx="90" cy="46" r="4" fill="#FCA5A5"/><circle cx="104" cy="46" r="4" fill="#FDE68A"/><circle cx="118" cy="46" r="4" fill="#A7F3D0"/><rect x="170" y="40" width="160" height="12" rx="6" fill="#fff" fill-opacity=".22"/><rect x="88" y="66" width="86" height="64" rx="10" fill="#C4B5FD" fill-opacity=".45"/><rect x="186" y="66" width="124" height="64" rx="10" fill="#fff" fill-opacity=".16"/><rect x="322" y="66" width="70" height="64" rx="10" fill="#F9A8D4" fill-opacity=".65"/></g>
+<text x="36" y="158" font-size="18" font-weight="700" fill="#fff">✦ Nodo · Admissions</text><text x="36" y="183" font-size="13.5" fill="#E4E0F2">Online admissions, enrolment and billing for a</text><text x="36" y="202" font-size="13.5" fill="#E4E0F2">fictional school. Hackathon team project.</text>
+<text x="36" y="228" font-size="12.5" font-weight="600" fill="#FFD3EA">Next.js · TypeScript · Supabase · n8n</text></g></svg>
