@@ -7,14 +7,14 @@
   <a href="https://github.com/swariggg?tab=repositories"><img src="assets/btn-projects.svg" height="44" alt="Projects" /></a>
 </p>
 
-## ✦ Philosophy & about
+## ✦ Me
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <b>⋆ About me</b>
       <br /><br />
-      Developer based in Quito, Ecuador. I learn by building: web applications, APIs and databases, with care for clear code and thoughtful details.
+      Developer in Quito, Ecuador. I learn by building: web applications, APIs and databases, with care for clear code and thoughtful details.
     </td>
     <td width="50%" valign="top">
       <b>⋆ Currently</b>
